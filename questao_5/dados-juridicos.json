@@ -1,0 +1,40 @@
+{
+    "clientes": {
+        "cliente_001": {
+            "id_cliente": 1,
+            "nome": "Wanderley Nascimento",
+            "email": "wandeb@email.com",
+            "telefone": "75999999999",
+            "estado": "BA",
+            "processos": {
+                "processo_001": {
+                    "id_processo": 101,
+                    "assunto": "Reclamação trabalhista",
+                    "data_abertura": "2022-06-25",
+                    "status": "concluído"
+                },
+                "processo_002": {
+                    "id_processo": 102,
+                    "assunto": "Danos morais",
+                    "data_abertura": "2025-12-13",
+                    "status": "em andamento"
+                }
+            }
+        },
+        "cliente_002": {
+            "id_cliente": 2,
+            "nome": "Bárbara Lima",
+            "email": "margarida@email.com",
+            "telefone": "28988888888",
+            "estado": "ES",
+            "processos": {
+                "processo_003": {
+                    "id_processo": 103,
+                    "assunto": "Processo civil",
+                    "data_abertura": "2026-01-30",
+                    "status": "em andamento"
+                }
+            }
+        }
+    }
+}

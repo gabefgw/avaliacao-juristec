@@ -1,0 +1,5 @@
+Para um caso de Clientes e Processos, a melhor abordagem seria
+criar uma coleção de clientes, na qual dentro dela, haveria
+uma pasta para cada cliente, e também outra pasta para os processos,
+diferentemente do uso do SQL, que é necessário fazer uma junção de dados.
+
